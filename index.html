@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>OpsPulse — Company Operations Hub</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div>
+        <h1>OpsPulse</h1>
+        <p class="subtitle">A lightweight operations hub for fast-moving teams</p>
+      </div>
+      <button id="clearDataBtn" class="danger">Reset Demo Data</button>
+    </header>
+
+    <main class="grid">
+      <section class="card">
+        <h2>Team Priorities</h2>
+        <form id="priorityForm" class="stack">
+          <input id="priorityTitle" placeholder="Priority title" required />
+          <select id="priorityOwner" required>
+            <option value="" disabled selected>Owner</option>
+            <option>Avery</option>
+            <option>Jordan</option>
+            <option>Morgan</option>
+            <option>Riley</option>
+          </select>
+          <select id="priorityStatus" required>
+            <option>Not Started</option>
+            <option>In Progress</option>
+            <option>Blocked</option>
+            <option>Done</option>
+          </select>
+          <input id="priorityDueDate" type="date" required />
+          <button type="submit">Add Priority</button>
+        </form>
+        <ul id="priorityList" class="list"></ul>
+      </section>
+
+      <section class="card">
+        <h2>Customer Escalations</h2>
+        <form id="escalationForm" class="stack">
+          <input id="escalationCustomer" placeholder="Customer" required />
+          <input id="escalationIssue" placeholder="Issue" required />
+          <select id="escalationSeverity" required>
+            <option>Low</option>
+            <option>Medium</option>
+            <option>High</option>
+            <option>Critical</option>
+          </select>
+          <button type="submit">Log Escalation</button>
+        </form>
+        <ul id="escalationList" class="list"></ul>
+      </section>
+
+      <section class="card full-width">
+        <h2>Executive Snapshot</h2>
+        <div class="stats" id="stats"></div>
+        <textarea id="dailyBrief" rows="6" placeholder="Write the daily executive brief..."></textarea>
+        <button id="saveBriefBtn">Save Daily Brief</button>
+      </section>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>
